@@ -1,0 +1,317 @@
+/* ===== FONT-FACE RALEWAY ===== */
+@font-face {
+    font-family: 'Raleway';
+    src: url('../fonts/Raleway-Regular.woff2') format('woff2'),
+         url('../fonts/Raleway-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Raleway';
+    src: url('../fonts/Raleway-Bold.woff2') format('woff2'),
+         url('../fonts/Raleway-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* ===== RESET ===== */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Raleway', Arial, sans-serif;
+    font-size: 1rem;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===== CONTAINER FIXE 1160px ===== */
+.container {
+    width: 1160px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #17abb3;
+    color: #fff;
+    padding: 30px 40px;
+}
+
+.header-photo {
+    flex-shrink: 0;
+    margin-right: 30px;
+}
+
+.header-photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.header-photo:hover img {
+    transform: scale(1.05);
+    cursor: zoom-in;
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.header-info h1 {
+    font-family: 'Lato', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.header-info h2 {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.header-contact {
+    display: flex;
+    gap: 40px;
+    align-self: center;
+    width: 100%;
+    justify-content: center;
+}
+
+
+.header-contact a:hover {
+    text-decoration: underline;
+}
+
+/* ===== MAIN : 2 colonnes Flexbox ===== */
+.main {
+    display: flex;
+}
+
+/* --- Colonne gauche (sidebar) --- */
+.sidebar {
+    width: 300px;
+    flex-shrink: 0;
+    background-color: #f5f5f5;
+    padding: 30px 25px;
+}
+
+/* --- Colonne droite (contenu) --- */
+.content {
+    flex: 1;
+    padding: 30px 35px;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #17abb3;
+    border-bottom: 2px solid rgb(202, 198, 198);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* ===== COMPÉTENCES (étoiles) ===== */
+.skill {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.stars {
+    display: flex;
+    gap: 3px;
+    align-items: center;
+}
+
+.star {
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.star.filled::before {
+    content: "★";
+    color: #1a8a7d;
+}
+
+.star.empty::before {
+    content: "☆";
+    color: #1a8a7d;
+}
+
+
+
+/* ===== LISTES (langues, qualités, centres d'intérêt) ===== */
+
+
+.list li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 6px;
+}
+
+.list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 6px;
+    height: 6px;
+    background-color: #17abb3;
+}
+.languages li::before {
+    content: none;
+}
+
+.languages li {
+    padding-left: 0;
+}
+.languages {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.language-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.language-name {
+    font-weight: 700;
+}
+
+.language-level {
+    text-align: right;
+}
+
+
+
+
+/* ===== PROFIL (texte justifié, indentation) ===== */
+.profile-text {
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* ===== TIMELINE (formations, stages, expériences) ===== */
+.timeline-item {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-left: 0 solid transparent;
+    
+}
+
+.timeline-item:hover {
+    background-color: #eaf5f4;
+    border-left: 4px solid #17abb3;
+}
+
+.timeline-item h4 {
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.timeline-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+}
+
+.timeline-place,
+.timeline-date {
+    margin: 0;
+}
+
+.timeline-place {
+    text-align: left;
+    font-size: 0.9rem;
+    color: #333;
+    font-style: italic;
+}
+
+.timeline-date {
+    text-align: right;
+    font-size: 0.85rem;
+    color: #17abb3;
+    white-space: nowrap;
+}
+
+
+/* ===== FOOTER ===== */
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a8a7d;
+    color: #fff;
+    padding: 15px 40px;
+    gap: 8px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.update-date {
+    font-size: 0.85rem;
+    text-align: center;
+    margin: 0;
+}
+
+.social a:hover {
+    opacity: 0.5;
+}
+
+
